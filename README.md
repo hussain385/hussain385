@@ -11,7 +11,7 @@
 
 I build production mobile and web apps with AI inside them: LLM assistants and agents, RAG knowledge bases, AI vision pipelines and workflow automation. Six years of shipping React Native, Next.js and Python products for teams in the USA, South Korea, Australia, Singapore, Spain and Pakistan. I treat every client project as a product, from scope to store release.
 
-| 6 yrs | 40+ | 20+ | 200K+ | Top Rated |
+| 6 yrs | 60+ | 40+ | 200K+ | Top Rated |
 |:---:|:---:|:---:|:---:|:---:|
 | engineering | projects delivered | apps on App Store &amp; Play | combined downloads | 100% JSS on Upwork |
 
@@ -24,27 +24,38 @@ I build production mobile and web apps with AI inside them: LLM assistants and a
 
 ## Experience
 
-**Full Stack Developer · Hegemonic** — USA (Remote) · Oct 2025 – Present
+| Period | Role | Company | Highlights |
+|:---|:---|:---|:---|
+| **Oct 2025 – Now** | Full Stack Developer | **Hegemonic** 🇺🇸 | ULegal AI: 5K+ downloads, 100+ paid subscribers · mobile app shipped in 5 days · backend 40% faster · leading MERN CRM team |
+| **Oct 2021 – Now** | Senior Mobile & AI Developer | **Freelance / Upwork** 🌍 | 60+ projects · Top Rated, 100% JSS within 2 years · Grail, Popup, Soo House, Relatable |
+| **May 2023 – Oct 2025** | Front-End Developer | **Two Pugs Pty Ltd** 🇦🇺 | Next.js logistics platform at 99% uptime · +30% shipment visibility · 15% faster page loads |
+| **Jul 2022 – Jun 2024** | Front-End Developer | **LeadingTech** 🇸🇬 | +20% engagement on a freelance marketplace · legacy → React migration, 30% less maintenance |
+| **Oct 2022 – Jun 2023** | Software Engineer | **Bloome** 🇪🇸 | React Native facial-diagnostics app, 20K+ downloads · AWS backend |
+| **Nov 2020 – Jun 2022** | Software Engineer (part-time) | **Saif Inspiration** 🇵🇰 | React, React Native and Redux apps with Maps, Firebase and REST APIs |
+
+<details>
+<summary><b>Hegemonic</b>: what I built</summary>
+<br>
+
 - Grew **ULegal AI** to 5K+ downloads and 100+ paid subscribers by building a Claude Sonnet 4.5 legal assistant grounded in a Qdrant RAG knowledge base
 - Shipped the ULegal mobile app in 5 days by porting the React web app to React Native with AI-assisted development, including Stripe and In-App Purchases
 - Improved backend performance by 40% by refactoring the Python backend into modular components
-- Built order, staff and map-based dispatch for **Arcann WastePilot**; leading the team building a new MERN CRM
+- Built order, staff and map-based dispatch for **Arcann WastePilot**, with automated invoicing and real-time analytics
+- Leading the development team building a new CRM on the MERN stack
 
-**Senior Mobile & AI Developer · Freelance (Upwork & direct clients)** — Remote · Oct 2021 – Present
-- Earned Top Rated and 100% Job Success within 2 years by delivering 40+ projects across e-commerce, AI, healthcare, logistics, SaaS and social platforms
-- Shipped AI products including Grail (photo → price in 1 week), Popup (15K+ downloads) and Relatable (2nd prize, Migrant Accelerator)
+</details>
 
-**Front-End Developer · Two Pugs Pty Ltd** — Australia (Remote) · May 2023 – Oct 2025
-- Kept a Next.js logistics platform at 99% production uptime; improved shipment visibility by 30% with real-time Leaflet tracking; cut page loads by 15%
+<details>
+<summary><b>Freelance / Upwork</b>: what I built</summary>
+<br>
 
-**Front-End Developer · LeadingTech** — Singapore (Remote) · Jul 2022 – Jun 2024
-- Increased engagement by 20% on a high-traffic freelance marketplace; cut maintenance overhead by 30% by leading a legacy-to-React migration
+- Earned Top Rated and 100% Job Success within 2 years by delivering 60+ projects across e-commerce, AI, healthcare, logistics, SaaS and social platforms
+- Made **Soo House** (100K+ downloads) 20% faster by upgrading React Native 0.76 → 0.84; fixed In-App Purchases and built event ticketing
+- Delivered **Grail's** AI pricing flow in 1 week: photo → item and condition → real eBay sold listings → price
+- Reached 15K+ downloads on **Popup** with 24/7 AI assistants that answer FAQs and qualify leads
+- Won 2nd prize at the Migrant Accelerator with **Relatable**, an AI couples app (frontend, speech-to-text, AI summaries)
 
-**Software Engineer · Bloome** — Barcelona, Spain (Remote) · Oct 2022 – Jun 2023
-- Reached 20K+ downloads with a React Native facial-diagnostics app for aesthetic-medicine patients, on an AWS backend I architected
-
-**Software Engineer · Saif Inspiration** — Pakistan (Part-Time) · Nov 2020 – Jun 2022
-- Built mobile and web apps with React, React Native and Redux, integrating Google Maps, Firebase and REST APIs
+</details>
 
 ## Selected work
 
