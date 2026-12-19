@@ -1,43 +1,54 @@
-👋 Hello, I'm Hussain Saifuddin
+<h1 align="center">Hussain Saifuddin</h1>
+<p align="center"><b>Mobile App &amp; AI Automation Specialist</b> · Senior Software Engineer · Karachi, Pakistan (remote worldwide)</p>
 
-🌐 Web & Hybrid Application Developer | 🚀 5+ Years of Crafting Digital Experiences
+<p align="center">
+  <a href="https://hussain-saifuddin.vercel.app"><img src="https://img.shields.io/badge/Portfolio-hussain--saifuddin.vercel.app-0f766e?style=flat-square" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/hussain-saifuddin786/"><img src="https://img.shields.io/badge/LinkedIn-hussain--saifuddin786-0a66c2?style=flat-square&logo=linkedin" alt="LinkedIn"></a>
+  <a href="https://www.npmjs.com/package/chat-foundry"><img src="https://img.shields.io/npm/dt/chat-foundry?style=flat-square&label=chat-foundry%20downloads&color=cb3837&logo=npm" alt="chat-foundry downloads"></a>
+  <a href="https://neosysai.com"><img src="https://img.shields.io/badge/NeosysAI-neosysai.com-111827?style=flat-square" alt="NeosysAI"></a>
+</p>
 
-📌 About Me
-----------------
-Senior software engineer with 5+ years of expertise in React Native, ReactJS, Next.js, and full stack development. Upwork Top-Rated freelancer with 30+ successfully delivered projects and a 100% client satisfaction score. Published 10+ apps on the App Store and Google Play. Experienced leading teams and working with cross functional teams across international companies in South Korea, Australia, Singapore, Spain,
-and Pakistan. Passionate about delivering exceptional user experiences through clean architecture and cutting edge technologies.
+I build production mobile and web apps with AI inside them: LLM assistants and agents, RAG knowledge bases, AI vision pipelines and workflow automation. Six years of shipping React Native, Next.js and Python products for teams in the USA, South Korea, Australia, Singapore, Spain and Pakistan. I treat every client project as a product, from scope to store release.
 
-🚀 My Expertise
-----------------
-I specialize in building responsive and high-performance web applications that captivate users and deliver exceptional results. Using cutting-edge front-end technologies like HTML5, CSS3, and JavaScript, I strive to create seamless and visually engaging experiences.
+| 6 yrs | 40+ | 20+ | 200K+ | Top Rated |
+|:---:|:---:|:---:|:---:|:---:|
+| engineering | projects delivered | apps on App Store &amp; Play | combined downloads | 100% JSS on Upwork |
 
-📱 Additionally, I excel in hybrid app development, harnessing the power of frameworks like React Native and Flutter to craft cross-platform applications that work seamlessly on both Android and iOS devices.
+## What I'm working on
 
-💡 Problem-Solving
-----------------
-I thrive on solving complex challenges. Whether it's optimizing code for performance, troubleshooting intricate bugs, or architecting robust systems, I approach each task with a solution-oriented mindset and an unwavering commitment to quality.
+- AI assistants on Claude with RAG over Qdrant, built into mobile apps
+- [chat-foundry](https://github.com/hussain385/chat-foundry): open-source AI chat library, now with ready-made web and React Native widgets (v0.2.0)
+- Leading a MERN CRM build at Hegemonic
+- [NeosysAI Solutions](https://neosysai.com): AI and workflow automation for businesses
 
-🧰 Tech Stack
-----------------
-Front-End: HTML5, CSS3, JavaScript, React, Vue.js
-Mobile App: React Native, Flutter
-Back-End: Node.js, Express.js, MongoDB
-Tools: Git, VS Code, JIRA
+## Selected work
 
-🌍 Open Source Advocate
-----------------
-I'm a strong advocate for the open-source community and actively contribute to projects aligned with my interests. You can find my collaborative work on GitHub, where I engage with developers worldwide to make technology more accessible and impactful.
+| Project | What it is | Result |
+|---|---|---|
+| **ULegal AI** | AI legal assistant: Claude chatbot grounded in a legal knowledge base (Qdrant RAG); web app ported to React Native in 5 days | 5K+ downloads, 100+ paid subscribers |
+| **Soo House** | Community app for expats in Korea; upgraded RN 0.76 → 0.84, fixed IAP, built event ticketing | 100K+ downloads, 20% faster |
+| **Grail** | One photo → AI identifies the item and condition → real eBay sold listings → price recommendation | Built in 1 week |
+| **Popup** | 24/7 AI assistants that answer FAQs and qualify leads for businesses | 15K+ downloads |
+| **Relatable** | AI couples app with speech-to-text and AI session summaries | 2nd prize, Migrant Accelerator |
+| **Bloome** | React Native app for aesthetic-medicine patients with facial diagnostics, backend on AWS | 20K+ downloads |
+| **Arcann WastePilot** | Runs a waste-hauling business from a phone: orders, staff, map dispatch, automated invoicing | Live in production |
 
-📚 Lifelong Learning
-----------------
-In the fast-paced tech landscape, continuous learning is key. I'm dedicated to staying up-to-date with the latest industry trends and enhancing my skills to ensure that I deliver top-tier solutions to every project.
+## Open source
 
-🤝 Let's Connect
-----------------
-I'm always eager to connect with fellow developers, tech enthusiasts, and anyone interested in web and mobile app development. Don't hesitate to reach out, and let's embark on a coding journey together!
+**[chat-foundry](https://www.npmjs.com/package/chat-foundry)**: headless AI chat logic for React, React Native and vanilla JS, with streaming adapters for OpenAI and Anthropic. v0.2.0 adds drop-in chat widgets for web and React Native (no native dependencies), five levels of theming, accessibility support and 43 automated tests. MIT.
 
-📫 Contact Me
-----------------
-📧 Email: hussainquetta53@gmail.com
-💼 LinkedIn: https://www.linkedin.com/in/hussain-saifuddin786/
-🌐 Portfolio: https://hussain-saifuddin.vercel.app/
+```bash
+npm install chat-foundry
+```
+
+## Stack
+
+**AI & automation**: Claude / Anthropic, OpenAI, RAG, Qdrant, LangChain, n8n, tool calling, streaming, AI vision & OCR, speech-to-text<br>
+**Mobile**: React Native, Expo, TypeScript, Reanimated, Vision Camera, In-App Purchases, push notifications, maps & location, Flutter<br>
+**Web & backend**: React, Next.js, Node.js, Express, Python, FastAPI, GraphQL, REST, WebSockets, Tailwind CSS, Three.js<br>
+**Data & cloud**: PostgreSQL, MongoDB, Firebase, AWS, Stripe
+
+## Contact
+
+Open to AI automation, mobile app and app-rescue work.<br>
+📧 hussainquetta53@gmail.com · 🌐 [hussain-saifuddin.vercel.app](https://hussain-saifuddin.vercel.app) · 💼 [LinkedIn](https://www.linkedin.com/in/hussain-saifuddin786/) · ⭐ Upwork Top-Rated
